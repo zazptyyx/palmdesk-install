@@ -6,39 +6,34 @@
 <meta name="robots" content="noindex">
 <title>掌控 · iOS 安装</title>
 <style>
-  :root { color-scheme: light dark; --text:#191b23; --muted:#585e6e; --background:#f5f6fb; --line:#d8dce8; }
-  body { margin:0; font:17px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif; background:var(--background); color:var(--text); }
-  main { max-width:460px; margin:0 auto; padding:clamp(34px,7vh,68px) 24px 36px; }
-  h1 { font-size:34px; letter-spacing:-0.02em; line-height:1.2; margin:0; }
-  .ver { font-size:15px; color:var(--muted); margin:8px 0 26px; }
-  p { margin:14px 0; }
-  a.install { display:block; margin:18px 0 12px; border-radius:15px; text-align:center; background:#065fd5; color:white; padding:14px; text-decoration:none; font-weight:600; font-size:19px; }
-  a.install:active { background:#034699; }
-  .fine { font-size:14px; color:var(--muted); }
-  h2 { font-size:20px; margin:28px 0 8px; }
-  ol { margin:4px 0 24px; padding-left:23px; }
-  li { margin:8px 0; }
-  footer { margin-top:24px; padding-top:16px; border-top:1px solid var(--line); }
-  @media (prefers-color-scheme:dark) {
-    :root { --text:#f6f7fb; --muted:#b3b7c3; --background:#101116; --line:#333644; }
+  :root { color-scheme: light dark; }
+  body { margin: 0; font: 17px/1.5 -apple-system, system-ui, sans-serif; background: #f2f2f7; color: #1d1d1f; }
+  main { max-width: 460px; margin: 0 auto; padding: 48px 20px; }
+  h1 { font-size: 30px; margin: 0 0 4px; }
+  .ver { color: #6e6e73; margin: 0 0 28px; font-size: 15px; }
+  a.install { display: block; text-align: center; background: #0a84ff; color: #fff; text-decoration: none;
+    font-size: 19px; font-weight: 600; padding: 15px; border-radius: 14px; }
+  ol { padding-left: 22px; margin: 28px 0 0; }
+  li { margin: 8px 0; }
+  .fine { color: #6e6e73; font-size: 14px; margin-top: 28px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #000; color: #f5f5f7; }
+    .ver, .fine { color: #98989d; }
   }
 </style>
 </head>
 <body>
 <main>
   <h1>掌控</h1>
-  <p class="ver">iOS 0.1.0（8） · 6.4 MB · iOS 15 及以上</p>
-  <p>安装页已迁移。此版本仍连接旧站，请收藏本页并在这里查看新版。</p>
-  <p><strong>请直接覆盖安装，不要先卸载。</strong><br>这样可以保留原来的配对和设置。</p>
-  <a class="install" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fzazptyyx.github.io%2Fpalmdesk-install%2Fmanifest.plist%3Fv%3Db145963">安装掌控</a>
-  <p class="fine">仅限已登记的那台 iPhone，请用 Safari 打开此页。</p>
-  <h2>如何确认更新成功</h2>
+  <p class="ver">版本 0.1.0（10）· 6.4 MB · 2026-12-18 16:12 UTC · 887209a</p>
+  <a class="install" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fzazptyyx.github.io%2Fpalmdesk-install%2Fmanifest.plist%3Fv%3D887209a">安装</a>
   <ol>
-    <li>点「安装掌控」，在系统弹窗里点「安装」。</li>
-    <li>回到主屏幕，等图标上的进度圈消失，再打开掌控。</li>
-    <li>在「设置」底部看到「检查更新」和版本 <strong>0.1.0 (8)</strong>，就说明安装成功。</li>
+    <li>用 iPhone 自带的 Safari 打开这一页（微信等 App 里打开的页面装不了）。</li>
+    <li>点「安装」，弹出的窗口里再点「安装」。</li>
+    <li>已安装旧版时请直接覆盖安装，保留原有配对和设置。不要先卸载。</li>
+    <li>安装后打开「设置」，核对版本 0.1.0（10）。以后可点「检查更新」。</li>
   </ol>
-  <footer class="fine">签名有效期至 2027 年 12 月 5 日<br>2026-12-16 · b145963</footer>
+  <p class="fine">只有登记过的那台 iPhone 能装，别的设备会提示无法安装。签名 2027-12-05 到期。</p>
 </main>
 </body>
 </html>
